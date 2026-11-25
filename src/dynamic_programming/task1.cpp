@@ -24,8 +24,8 @@ void Task1() {
         int bonus = clearing[i] == '"' ? 1 : 0;
         std::array<int, 3> variants;
         variants[0] = (i >= 1 && dp[i - 1] != -1) ? (dp[i - 1] + bonus) : (-1);
-        variants[1] = (i >= 3 && dp[i - 3] != -1) ? (dp[i-3] + bonus) : (-1);
-        variants[2] = (i >= 5 && dp[i - 5] != -1) ? (dp[i-5] + bonus) : (-1);
+        variants[1] = (i >= 3 && dp[i - 3] != -1) ? (dp[i - 3] + bonus) : (-1);
+        variants[2] = (i >= 5 && dp[i - 5] != -1) ? (dp[i - 5] + bonus) : (-1);
 
         int maxPrev = *std::ranges::max_element(variants);
         dp[i] = (maxPrev != -1) ? maxPrev : dp[i];
