@@ -6,6 +6,8 @@ target_sources(dynamic_structures
         main.cpp
         task1.cpp
         task2.cpp
+        task3.cpp
+        task4.cpp
 )
 
 target_link_libraries(dynamic_structures PRIVATE common)
