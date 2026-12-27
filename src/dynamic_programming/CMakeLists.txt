@@ -12,6 +12,4 @@ target_sources(dynamic_programming
         task5s.cpp
 )
 
-target_link_libraries(dynamic_programming PRIVATE common)
-
-petri_configure_target(dynamic_programming VS_STARTUP)
+target_link_libraries(dynamic_programming PRIVATE petri::options common)

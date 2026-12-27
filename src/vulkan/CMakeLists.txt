@@ -10,6 +10,7 @@ target_sources(vulkan
 )
 
 target_link_libraries(vulkan PRIVATE
+    petri::options
     common
     SDL3::SDL3
     glm::glm
@@ -18,4 +19,14 @@ target_link_libraries(vulkan PRIVATE
     VulkanMemoryAllocator-Hpp::VulkanMemoryAllocator-Hpp
 )
 
-petri_configure_target(vulkan VS_STARTUP)
+if(WIN32)
+    if(MINGW)
+        target_sources(vulkan PRIVATE "${PROJECT_SOURCE_DIR}/cmake/win32.rc")
+    else()
+        target_sources(vulkan PRIVATE "${PROJECT_SOURCE_DIR}/cmake/win32.manifest")
+    endif()
+
+    target_link_libraries(vulkan PRIVATE comctl32)
+endif()
+
+petri_copy_runtime_dlls(vulkan)

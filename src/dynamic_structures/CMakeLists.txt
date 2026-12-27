@@ -10,6 +10,4 @@ target_sources(dynamic_structures
         task4.cpp
 )
 
-target_link_libraries(dynamic_structures PRIVATE common)
-
-petri_configure_target(dynamic_structures VS_STARTUP)
+target_link_libraries(dynamic_structures PRIVATE petri::options common)

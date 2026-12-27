@@ -7,6 +7,4 @@ target_sources(bst
         task1.cpp
 )
 
-target_link_libraries(bst PRIVATE common)
-
-petri_configure_target(bst VS_STARTUP)
+target_link_libraries(bst PRIVATE petri::options common)

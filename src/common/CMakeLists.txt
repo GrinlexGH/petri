@@ -9,6 +9,7 @@ target_sources(common
         logging.cpp
 )
 
-target_link_libraries(common PUBLIC fmt::fmt)
-
-petri_configure_target(common)
+target_link_libraries(common
+    PRIVATE petri::options
+    PUBLIC fmt::fmt
+)

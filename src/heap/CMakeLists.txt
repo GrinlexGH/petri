@@ -11,6 +11,4 @@ target_sources(heap
         task5.cpp
 )
 
-target_link_libraries(heap PRIVATE common)
-
-petri_configure_target(heap VS_STARTUP)
+target_link_libraries(heap PRIVATE petri::options common)

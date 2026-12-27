@@ -15,6 +15,4 @@ target_sources(sorting
         quick_select.cpp
 )
 
-target_link_libraries(sorting PRIVATE common)
-
-petri_configure_target(sorting VS_STARTUP)
+target_link_libraries(sorting PRIVATE petri::options common)
