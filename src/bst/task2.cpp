@@ -30,7 +30,7 @@ struct Huinya {
         return added;
     }
 
-    int Get(size_t k) {
+    int Get(size_t k) const {
         Node* cur = root;
         while (cur) {
             size_t leftSize = cur->left ? static_cast<size_t>(cur->left->size) : 0;

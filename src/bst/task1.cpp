@@ -3,7 +3,7 @@
 #include <iostream>
 #include <vector>
 
-bool Can(std::vector<long long>& a, int k, int dist) {
+bool Can(std::vector<long long>& a, int k, long long dist) {
     int count = 1;
     long long last = a[0];
     for (std::size_t i = 1; i < a.size(); i++) {
