@@ -1,4 +1,5 @@
 add_library(common STATIC)
+add_library(petri::common ALIAS common)
 
 target_sources(common
     PUBLIC

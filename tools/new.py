@@ -29,7 +29,7 @@ target_sources(@NAME@
         main.cpp
 )
 
-target_link_libraries(@NAME@ PRIVATE common)
+target_link_libraries(@NAME@ PRIVATE petri::options petri::common)
 
 petri_configure_target(@NAME@ VS_STARTUP)
 """

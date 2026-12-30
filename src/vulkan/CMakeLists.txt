@@ -11,7 +11,7 @@ target_sources(vulkan
 
 target_link_libraries(vulkan PRIVATE
     petri::options
-    common
+    petri::common
     SDL3::SDL3
     glm::glm
     Vulkan::Headers

@@ -15,4 +15,4 @@ target_sources(sorting
         quick_select.cpp
 )
 
-target_link_libraries(sorting PRIVATE petri::options common)
+target_link_libraries(sorting PRIVATE petri::options petri::common)
