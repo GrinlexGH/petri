@@ -1,6 +1,13 @@
-#include <SDL3/SDL.h>
-#include <SDL3/SDL_vulkan.h>
+#include <cstdint>
+#include <exception>
+#include <stdexcept>
+#include <string>
+
+#include <SDL3/SDL_events.h>
+#include <SDL3/SDL_init.h>
+#include <SDL3/SDL_video.h>
 #include <VkBootstrap.h>
+#include <fmt/base.h>
 #include <fmt/format.h>
 #include <vulkan/vulkan_raii.hpp>
 

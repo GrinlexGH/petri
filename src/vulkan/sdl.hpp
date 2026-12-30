@@ -1,10 +1,8 @@
 #pragma once
 #include <span>
-#include <stdexcept>
-#include <string>
 
-#include <SDL3/SDL.h>
-#include <fmt/format.h>
+#include <SDL3/SDL_init.h>
+#include <SDL3/SDL_video.h>
 #include <vulkan/vulkan.h>
 
 namespace sdl {
