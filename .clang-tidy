@@ -34,7 +34,10 @@ Checks: >
   readability-convert-member-functions-to-static,
   readability-inconsistent-declaration-parameter-name,
 
+  misc-include-cleaner,
+
   clang-analyzer-*,
+  -clang-analyzer-optin.*,
   -clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling
 
 CheckOptions:
@@ -84,6 +87,8 @@ CheckOptions:
     value: '_t'
   - key: readability-identifier-naming.PrivateMemberPrefix
     value: 'm_'
+  - key: readability-identifier-naming.ProtectedMemberPrefix
+    value: 'm_'
   - key: readability-identifier-naming.GlobalConstantPrefix
     value: 'k'
   - key: readability-identifier-naming.EnumConstantPrefix
@@ -92,5 +97,5 @@ CheckOptions:
     value: 'g_'
 
 WarningsAsErrors: ''
-HeaderFilterRegex: 'skylabs/**/*.*'
+HeaderFilterRegex: '.*skylabs[/\\].*'
 FormatStyle: file
